@@ -1,0 +1,30 @@
+# Entorno virtual
+biblioteca_env/
+
+# Archivos de entorno y secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+*.log
+
+# VSCode
+.vscode/
+
+# JetBrains
+.idea/
+venv/
+env/
+
+__pycache__/
+dq.sqlite3
+
+.env
+
+.vscode/
+biblioteca_env/
